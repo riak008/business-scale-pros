@@ -1,0 +1,51 @@
+.sbsp-customer-access-btn{
+    display: inline-block;
+    padding: 2px 2px;
+    border-radius: 7px;
+    font-size: 11px;
+    border-radius: 2px;
+    margin: 2px;
+}
+
+.sbsp-customer-access-allowed{
+    background-color: #C6E1C6;
+    color: black;
+}
+
+.sbsp-customer-access-blocked{
+    background-color: #dc0012;
+    color: white;
+}
+
+.sbsp-send-order-data-to-courier-btn{
+    display: inline-block;
+    padding: 2px 2px;
+    border-radius: 7px;
+    font-size: 11px;
+    border-radius: 2px;
+    margin: 2px;
+    background-color: 		#6c757d;
+    color: white;
+    cursor: pointer;
+}
+
+.sent-to-courier{
+    background-color: 	#28a745;
+}
+
+.sbsp-order-invoice-print-btn{
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 7px;
+    font-size: 11px;
+    border-radius: 2px;
+    margin: 2px;
+    background-color: #6c757d;
+    color: white;
+    cursor: pointer;
+}
+
+.sbsp-woo-invoice-generated{
+    background-color: #28a745;
+    color: white;
+}
